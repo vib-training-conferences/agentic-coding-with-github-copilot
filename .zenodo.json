@@ -1,6 +1,6 @@
 {
   "title": "Agentic Coding with GitHub Copilot",
-  "version": "v2026.05",
+  "version": "v2026.12",
   "license": "CC-BY",
   "upload_type": "lesson",
   "description": "<p>In this hands-on workshop, you'll learn how to move beyond chat-based coding and design structured, agentic coding workflows with GitHub Copilot.<\/p>",
@@ -21,6 +21,7 @@
     },
     {
         "name": "Bruna Piereck",
+        "orcid": "0000-0001-6691-4233",
         "type": "Other"
     }
   ],
@@ -34,7 +35,7 @@
   ],
   "communities": [
     {
-      "identifier": "vibtcp"
+      "identifier": "vib-training-conferences"
     }
   ]
 }
