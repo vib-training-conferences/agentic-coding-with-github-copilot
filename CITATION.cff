@@ -5,15 +5,19 @@ authors:
   family-names: Heyse
   affiliation: VIB
   orcid: 0000-0003-2179-0366
+- given-names: Bruna
+  family-names: Piereck Moura
+  affiliation: VIB
+  orcid: 0000-0001-6691-4233
 contact:
 - given-names: Jolan
   family-names: Heyse
   affiliation: VIB
   orcid: 0000-0003-2179-0366
 title: "Agentic Coding with GitHub Copilot"
-version: v1.0.0
+version: v1.1.0
 doi: ~
-date-released: 2026-05-24
+date-released: 2026-12-29
 keywords:
 - AI 
 - LLM
@@ -28,4 +32,4 @@ abstract: "In this hands-on workshop, you'll learn how to move beyond chat-based
 identifiers:
 - type: url
   value: https://github.com/vib-training-conferences/agentic-coding-with-github-copilot
-  version: v2026.04
+  version: v2026.12
